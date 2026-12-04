@@ -183,7 +183,7 @@ Behavioural rules currently encoded:
     run; the reply and the fit note state both the gross and the net.
 28. **Match the funder to the size of the ask, not the claim.** Never name a funder
     whose published minimum is above the request; under $500K only Legalist and
-    Greybridge reach it per the directory. No "institutional funders find this
+    Greybridge (from $250K, its own site) reach it; under $250K only Legalist. No "institutional funders find this
     attractive" for a sub-$1M request.
 29. **A short runway is an obstacle.** Trial or need within about two months means new
     funding is unlikely to close in time; name the ruling or report a funder would wait
